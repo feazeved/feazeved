@@ -4,7 +4,7 @@
 
 I am a developer at **42 Porto** focused on writing reliable, high-performance, and deterministic code. I treat software development as an engineering craft, where quality is never an afterthought.
 
-My work is guided by high-integrity standards, specifically the **NASA Power of Ten Rules**, to ensure that the systems I build are robust and failure-resistant.
+My work is guided by high-integrity standards to ensure that the systems I build are robust and failure-resistant.
 
 ---
 
